@@ -35,7 +35,7 @@ WIP
 WIP
 
 ## _Filtering_
-WIP
+BindCraft utilizes a range of filters, based on deep learning metrics as predicted by AlphaFold2, as well as PyRosetta physics-based metrics. Generally we find the set of default filters to be very robust and **do not recommend changing or relaxing it**, the exception being the use of peptide filters for peptide design. Another exception is disabling or relaxing the “Binder_RMSD” filter, which compares the backbone deviation of the binder in complex with the target protein and the binder alone. Higher RMSD might be desired for more conformationally flexible binders or peptides with induced fit. We consider the pLDDT, i_pTM and i_pAE AlphaFold2 filters to be most discriminative. However, we caution that **NONE of the current computational metrics are predictive of affinity** in any way.
 
 ## _Design selection_
 WIP
