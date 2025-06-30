@@ -1,8 +1,11 @@
 ## _De novo binder design with BindCraft_
-> BindCraft is a computational pipeline that uses a structure of your target protein to generate a set of _de novo_ designed binders. BindCraft was written to minimise user intervention and enable robust and automated design generation. Below we describe several best practices when running BindCraft, answer frequently asked questions, as well as provide running and troubleshooting tips.
+
+BindCraft is a computational pipeline that uses a structure of your target protein to generate a set of _de novo_ designed binders. BindCraft was written to minimise user intervention and enable robust and automated design generation. Below we describe several best practices when running BindCraft, answer frequently asked questions, as well as provide running and troubleshooting tips.
+
+***
 
 ## _Installation_
-> BindCraft runs only on **Linux-based systems** and requires either conda or mamba packet manager to be installed. It can then be installed using a simple bash script, which creates a new conda environment with all required packages. During installation it is recommended to directly specify the necessary CUDA version. Majority of installation problems are caused by version inconsistencies between JAX and other packages, which needs to be addressed on each hardware system individually. If there are problems with conda environment activation, the path to the environment can be manually specified in the run script. 
+BindCraft runs only on **Linux-based systems** and requires either conda or mamba packet manager to be installed. It can then be installed using a simple bash script, which creates a new conda environment with all required packages. During installation it is recommended to directly specify the necessary CUDA version. Majority of installation problems are caused by version inconsistencies between JAX and other packages, which needs to be addressed on each hardware system individually. If there are problems with conda environment activation, the path to the environment can be manually specified in the run script. 
 
 BindCraft utilizes several software packages for design generation, notably ColabDesign, ProteinMPNN, and PyRosetta. **Commercial users have to obtain a license for installing and using PyRosetta.** BindCraft was intended to run on an HPC cluster with Slurm job scheduling, however can easily be run on local installations using the provided bash or python script. 
 
