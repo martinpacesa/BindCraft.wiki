@@ -41,8 +41,10 @@ BindCraft utilizes a range of filters, based on deep learning metrics as predict
 WIP
 
 ## _Troubleshooting & common questions_
-* Mismatched number of atoms during alignment
+* _Mismatched number of atoms during alignment_
+
 Check that your input target PDB does not have partial residues or orphan atoms left over from target trimming.
 
-* Binder does not target the intended hotspot
+* _Binder does not target the intended hotspot_
+
 This is both a bug and a feature. The hotspot (contact) loss is only a part of the composite design function, and a successful design has to satisfy multiple criteria to be accepted, including the confidence of prediction. If the model determines there is a more suitable binding site in the area and it provides significantly better computational scores, it will place the binder there. This is an intended functionality, as it disallows forcing binders into unfavourable sites. If the targeting of a particular site is still desired, one can either do a more forceful trimming of the target, mutating the preferred site to lysines, or including a binder covering the site in the input model. Alternatively, in some cases, “_hardtarget” settings with initial guess prediction can help to correct this.
